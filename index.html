@@ -7,6 +7,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="SAF7 System">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>SAF7 System</title>
@@ -15,6 +16,7 @@
 html[data-theme="dark"]{--bg:#0f1620;--card:#16202c;--txt:#e6edf5;--muted:#93a4b8;--pri:#173a58;--pri2:#2e75b6;--ok:#7ed492;--bad:#c62828;--neg:#ff8a80;--pos:#7ed492;--line:#2a3a4d;--line2:#1f2c3a;--cell:#1b2734;--inputbg:#0f1a24;--foot:#1d2b3a;--accent:#7fb8ec;--note-bg:#2a2413;--note-bd:#5c4a1a;--warn-bg:#3a1c1c;--stk-bg:#2a2118;--taginv-bg:#16301f;--taginv-tx:#8fdca2;--tagops-bg:#33260f;--tagops-tx:#f0bd6a;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--txt);font-size:14px}
 header{background:var(--pri);color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.hlogo{height:26px;width:26px;border-radius:7px;vertical-align:-5px;margin-inline-end:8px}
 header h1{font-size:18px;margin:0}
 .btn{background:var(--pri2);color:#fff;border:0;border-radius:6px;padding:7px 12px;cursor:pointer;font-size:13px}
 .btn.sec{background:var(--card);color:var(--accent);border:1px solid var(--pri2)}.btn.red{background:var(--bad)}
@@ -109,7 +111,7 @@ table.ma-tbl{border-collapse:separate;border-spacing:0;width:auto;min-width:100%
 #syncst{font-size:12px;color:#cfe3f5}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script></head><body>
-<header><h1>SAF7 System</h1>
+<header><h1><img src="icon-192.png" alt="" class="hlogo">SAF7 System</h1>
 <div class="hd-btns"><span id="syncst"></span>
 <button class="btn sec" onclick="printTab()">🖨 تصدير PDF</button>
 <button class="btn sec" onclick="exportJSON()">⬇ نسخة احتياطية</button>
